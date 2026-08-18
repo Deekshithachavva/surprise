@@ -32,11 +32,7 @@
 
   </div>
 
-  <button
-    class="moving-button"
-    [style.left.%]="buttonX"
-    [style.top.%]="buttonY"
-    (click)="moveButton()">
+  <button class="moving-button" [style.left.%]="buttonX" [style.top.%]="buttonY" (click)="moveButton()">
 
     CLICK HERE 🎁
 
@@ -44,177 +40,6 @@
 
 </div>
 
-
-<!-- ============================= -->
-<!-- PAGE 2 - QUESTIONS -->
-<!-- ============================= -->
-
-<!-- <div class="page questions-page" *ngIf="currentPage === 2">
-
-  <div class="question-container">
-
-    <h1>Okay...Okay You did it  !!</h1>
-
-    <p class="subtitle">
-      But wait! Your surprise isn't ready yet. 😏
-    </p>
-
-    <div class="question-card">
-      <h2>
-        {{ questions[currentQuestion].question }}
-      </h2>
-
-      <div class="answers">
-
-        <button
-          class="answer-button yes-button"
-          (click)="selectAnswer('yes')">
-           Yes ... ❤️
-        </button>
-
-        <button
-          class="answer-button no-button"
-          (click)="selectAnswer('no')">
-           No ... 😏
-        </button>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</div> -->
-
-<!-- <div class="page questions-page" *ngIf="currentPage === 2">
-
-  <div class="quiz-bg">
-    <div class="quiz-orb orb-1"></div>
-    <div class="quiz-orb orb-2"></div>
-
-    <span class="quiz-spark spark-1">✦</span>
-    <span class="quiz-spark spark-2">✧</span>
-    <span class="quiz-spark spark-3">✦</span>
-    <span class="quiz-spark spark-4">✧</span>
-    <span class="quiz-spark spark-5">♡</span>
-    <span class="quiz-spark spark-6">✦</span>
-  </div>
-
-
-  <div class="question-container">
-
-    <div class="quiz-top-badge">
-      <span>🔐</span>
-      SECRET SURPRISE CHECKPOINT
-    </div>
-
-
-    <h1 class="quiz-heading">
-      Not so fast... 😏
-    </h1>
-
-
-    <p class="quiz-subtitle">
-      Your surprise is still locked.
-      Answer this honestly to continue.
-    </p> -->
-
-
-    <!-- NO QUESTION NUMBER -->
-    <!-- <div class="secret-question-label">
-      <span class="secret-dot"></span>
-      SECRET QUESTION
-      <span class="secret-dot"></span>
-    </div>
-
-
-    <div class="modern-question-card">
-
-      <div class="question-bubble">
-        💭
-      </div>
-
-
-      <div class="question-mini-label">
-        ANSWER HONESTLY
-      </div>
-
-
-      <h2>
-        {{ questions[currentQuestion].question }}
-      </h2>
-
-
-      <div class="question-divider">
-        <span>♥</span>
-      </div>
-
-
-      <div class="modern-answers">
-
-        <button
-          class="modern-answer yes-answer"
-          (click)="selectAnswer('yes')">
-
-          <div class="answer-circle">
-            ❤️
-          </div>
-
-          <div class="answer-text">
-            <strong>Yes</strong>
-            <small>...Of course!</small>
-          </div>
-
-          <span class="answer-arrow">
-            →
-          </span>
-
-        </button>
-
-
-        <button
-          class="modern-answer no-answer"
-          (click)="selectAnswer('no')">
-
-          <div class="answer-circle">
-            😏
-          </div>
-
-          <div class="answer-text">
-            <strong>No..</strong>
-            <small>Hmm.... really?</small>
-          </div>
-
-          <span class="answer-arrow">
-            →
-          </span>
-
-        </button>
-
-      </div> -->
-
-
-      <!-- DECORATIVE ONLY - DOES NOT SHOW PROGRESS -->
-      <!-- <div class="mystery-line">
-        <span></span>
-      </div>
-
-    </div>
-
-
-    <p class="quiz-bottom-note">
-      👀 Choose carefully... every answer unlocks something.
-    </p>
-
-  </div>
-
-</div> -->
-
-
-
-<!-- ===================================================== -->
-<!-- PAGE 2 - SECRET LETTER QUESTIONS -->
-<!-- ===================================================== -->
 
 <div class="page letter-question-page" *ngIf="currentPage === 2">
 
@@ -307,9 +132,7 @@
 
         <div class="letter-answers">
 
-          <button
-            class="letter-answer letter-yes"
-            (click)="selectAnswer('yes')">
+          <button class="letter-answer letter-yes" (click)="selectAnswer('yes')">
 
             <span class="choice-icon">
               ❤️
@@ -327,9 +150,7 @@
           </button>
 
 
-          <button
-            class="letter-answer letter-no"
-            (click)="selectAnswer('no')">
+          <button class="letter-answer letter-no" (click)="selectAnswer('no')">
 
             <span class="choice-icon">
               😏
@@ -452,21 +273,14 @@
           ❤️
         </span>
 
-        <input
-          #crushInput
-          type="text"
-          class="crush-input"
-          placeholder="Type the name here..."
-          autocomplete="off"
+        <input #crushInput type="text" class="crush-input" placeholder="Type the name here..." autocomplete="off"
           (keyup.enter)="submitCrush(crushInput.value); crushInput.value = ''">
 
       </div>
 
 
       <!-- BUTTON -->
-      <button
-        class="crush-submit-button"
-        (click)="submitCrush(crushInput.value); crushInput.value = ''">
+      <button class="crush-submit-button" (click)="submitCrush(crushInput.value); crushInput.value = ''">
 
         <span>
           Lock My Answer
@@ -493,22 +307,18 @@
   <!-- CRUSH ANSWER DIALOG -->
   <!-- =================================================== -->
 
-  <div
-    class="crush-dialog-overlay"
-    *ngIf="showCrushDialog">
+  <div class="crush-dialog-overlay" *ngIf="showCrushDialog">
 
-    <div
-      class="crush-dialog"
-      [class.crush-final-dialog]="crushDialogFinal">
+    <div class="crush-dialog" [class.crush-final-dialog]="crushDialogFinal">
 
 
       <!-- Dialog icon -->
       <div class="crush-dialog-icon">
 
         {{
-          crushDialogFinal
-            ? '💖'
-            : '😏'
+        crushDialogFinal
+        ? '💖'
+        : '😏'
         }}
 
       </div>
@@ -526,14 +336,12 @@
       </p>
 
 
-      <button
-        class="crush-dialog-button"
-        (click)="closeCrushDialog()">
+      <button class="crush-dialog-button" (click)="closeCrushDialog()">
 
         {{
-          crushDialogFinal
-            ? 'Okay, continue 🎁'
-            : 'Let me try again 😌'
+        crushDialogFinal
+        ? 'Okay, continue 🎁'
+        : 'Let me try again 😌'
         }}
 
       </button>
@@ -553,43 +361,36 @@
 
   <div class="memories-container">
 
-    <!-- <div class="small-text">
-      YOU PASSED THE TEST 😎
-    </div> -->
 
     <h1>Something Special ❤️</h1>
 
-    <!-- <p class="memory-intro">
-      A small collection of moments that make you special.
-    </p> -->
+    <div class="memory-wall">
 
-<div class="memory-wall">
+      <div class="photo-card photo-1">
+        <img [src]="photos[0]" alt="Memory 1 ❤️">
+      </div>
 
-  <div class="photo-card photo-1">
-    <img [src]="photos[0]" alt="Memory 1 ❤️">
-  </div>
+      <div class="photo-card photo-2">
+        <img [src]="photos[1]" alt="Memory 2 ❤️">
+      </div>
 
-  <div class="photo-card photo-2">
-    <img [src]="photos[1]" alt="Memory 2 ❤️">
-  </div>
+      <div class="photo-card photo-3">
+        <img [src]="photos[2]" alt="Memory 3 ❤️">
+      </div>
 
-  <div class="photo-card photo-3">
-    <img [src]="photos[2]" alt="Memory 3 ❤️">
-  </div>
+      <div class="photo-card photo-4">
+        <img [src]="photos[3]" alt="Memory 4 ❤️">
+      </div>
 
-  <div class="photo-card photo-4">
-    <img [src]="photos[3]" alt="Memory 4 ❤️">
-  </div>
+      <div class="photo-card photo-5">
+        <img [src]="photos[4]" alt="Memory 5 ❤️">
+      </div>
 
-  <div class="photo-card photo-5">
-    <img [src]="photos[4]" alt="Memory 5 ❤️">
-  </div>
+      <div class="photo-card photo-6">
+        <img [src]="photos[5]" alt="Memory 6 ❤️">
+      </div>
 
-  <div class="photo-card photo-6">
-    <img [src]="photos[5]" alt="Memory 6 ❤️">
-  </div>
-
-</div>
+    </div>
 
 
 
@@ -622,9 +423,9 @@
     </h1>
 
     <p class="final-message">
-     😄 Hope this little surprise made you smile. 😄
+      😄 Hope this little surprise made you smile. 😄
     </p>
-    
+
     <p class="final-message highlight">
       I think still you are not smiling, if it make you happy just share it. ❤️
     </p>
@@ -642,7 +443,7 @@
       Experience It Again 🔄
     </button>
 
-  </div> 
+  </div>
 
 </div>
 
@@ -663,9 +464,7 @@
       {{ toastMessage }}
     </p>
 
-    <button
-      class="toast-continue-button"
-      (click)="closeToast()">
+    <button class="toast-continue-button" (click)="closeToast()">
       Okay 😌
     </button>
 
